@@ -1,4 +1,6 @@
-﻿＊ジャンクヤード・ドッグ,* Junkyard Dog,item/weapon/it_wp_13_066.ice,5e\667f400306165bca500b26505c7498
+﻿＊マジカルサファイア,* Magical Sapphire,item/weapon/it_wp_13_055.ice,66\56aef6c7f98ac3233213421b1a7407
+＊ジャンクヤード・ドッグ,* Junkyard Dog,item/weapon/it_wp_13_066.ice,5e\667f400306165bca500b26505c7498
+＊マジカルルビー,* Magical Ruby,item/weapon/it_wp_13_139.ice,1c\c46edd6be4d7eb33fa585044650952
 エッジレボルシオ,Edge Revolsio,item/weapon/it_wp_13_253.ice,67\d0abf7b57f43a4edbb8e5cabb21906
 エッジドミナシオ,Edge Dominacio,item/weapon/it_wp_13_254.ice,77\3a4338c64515bfb8639c6bfad4e6d8
 エッジインクルシオ,Edge Inclusio,item/weapon/it_wp_13_255.ice,c3\93cc2c8f66c5a5a5c69beb18f3212b
@@ -58,6 +60,7 @@ DEBUG - プリムウォンド,Steel Primm Wand,item/weapon/it_wp_13_527.ice,93\5
 ,,item/weapon/it_wp_13_555.ice,0e\cdb482de0f94f78adc79d07b4a6e81
 ,,item/weapon/it_wp_13_556.ice,60\2672080bbacfdb02bc5d6fb5ee05b0
 ,,item/weapon/it_wp_13_557.ice,ce\537c6d4013bfee4b01d8e2bad449e4
+,,item/weapon/it_wp_13_558.ice,86\57ebd489888a357e3b7f731e2bde84
 ,,item/weapon/it_wp_13_559.ice,a8\d629c866130b04bd371fb61b4151c8
 ,,item/weapon/it_wp_13_560.ice,26\8b0980ec74e0ce2af83f38531dd1c0
 ,,item/weapon/it_wp_13_561.ice,18\ea6abe4ef76fb40c987594f2e6a7a7
@@ -129,6 +132,7 @@ DEBUG - プリムウォンド,Steel Primm Wand,item/weapon/it_wp_13_527.ice,93\5
 ,,item/weapon/it_wp_13_635.ice,6a\eb1929f36d8e8943bfc8f5b7326902
 ,,item/weapon/it_wp_13_636.ice,8e\09db8b9835cc96e37491c2d72ee72c
 ,,item/weapon/it_wp_13_637.ice,cf\dd206dcf33e4060f908a92aa68b235
+,,item/weapon/it_wp_13_638.ice,b8\5096783fcc6743ccb5f6e6070494af
 ,,item/weapon/it_wp_13_639.ice,3c\d1c20be9db92aad45332499a3df14b
 ,,item/weapon/it_wp_13_640.ice,7b\a05b1cfa9c22b74f9d0fb324a4c706
 ,,item/weapon/it_wp_13_641.ice,7e\dfb795fef17abdd459b8c0dda0f581
@@ -154,6 +158,7 @@ DEBUG - プリムウォンド,Steel Primm Wand,item/weapon/it_wp_13_527.ice,93\5
 ,,item/weapon/it_wp_13_664.ice,f9\a25d62ab6a7c87f92b7e5f842d8948
 ,,item/weapon/it_wp_13_665.ice,2d\c97e050e7bbe08e33308b3ae3d2f43
 ,,item/weapon/it_wp_13_666.ice,0e\f754572b0bc1c36b2044a239a6bd21
+,,item/weapon/it_wp_13_668.ice,4b\cc328d3fd6d966f6af6766626c1c5b
 ,,item/weapon/it_wp_13_669.ice,c6\d4df85d008af98c0af85a1a05754a4
 ,,item/weapon/it_wp_13_670.ice,30\f405461a3dbd6fddc8d259768f4868
 ,,item/weapon/it_wp_13_671.ice,bd\b2458f246112c310d75f1a7c933c86
@@ -175,3 +180,7 @@ DEBUG - プリムウォンド,Steel Primm Wand,item/weapon/it_wp_13_527.ice,93\5
 ,,item/weapon/it_wp_13_688.ice,f8\84ee16bc24eb042788d4dd6acaff14
 ,,item/weapon/it_wp_13_691.ice,23\6b49537e888313ce8b090ee1f716c3
 ,,item/weapon/it_wp_13_692.ice,de\f047c3ce35a69fb50fee6ba07b0860
+,,item/weapon/it_wp_13_693.ice,d2\b834a1d669bcc902cf659a08c1d67d
+,,item/weapon/it_wp_13_695.ice,b1\069e9879934d7bfbd287900be25f92
+,,item/weapon/it_wp_13_696.ice,d6\ee4def4875d6f1669faa04728dcbe6
+,,item/weapon/it_wp_13_700.ice,a8\2043c0013edaf240a411a0973efb43
