@@ -48,6 +48,8 @@ en_gd_pyc_common.ice,81\92a7560f76d3554c8fd796d1494f42
 ボムクス・ソード,Bomks Sword,en_r01_gd_sol_swbold.ice,96\fbf161a28dd7770dace82d9544e2f5
 ペダクス・ソード,Pettax Sword,en_r01_gd_sol_swld.ice,44\586ed71e30b347bacb5b91f20bb260
 en_gd_sol_common.ice,3f\374d3ce809469e3666c4571719e017
+ドッツ,Dotts,en_r01_gd_forlt_ba.ice,57\79b88f44911bdda74126763a59d5b7
+en_gd_forlt_common.ice,82\87196a8ad1b27e41de93aff3c8db97
 ガラガロンゴ,Gara Garongo,en_r01_nat_armma_ba.ice,9c\ea6c221eebc264674700652c671072
 ガロンゴ・ジオ,Garongo Geo,en_r01_nat_armma_bi.ice,67\9e4a2fdf3a27f970a65f799f21166d
 en_nat_armma_common.ice,d5\da138f5d9ff25cfce478e0cb381edb
@@ -211,6 +213,8 @@ en_gd_sna_common.ice,19\13fe9f18bab54a9781bde4adfceebb
 デザス・ガン,Deser Gun,en_r02_gd_sol_ri.ice,a7\5b72edb8522d51ea6e7adcb82e5a86
 デザス・ソード,Deser Sword,en_r02_gd_sol_sw.ice,07\099b0b4d38fec6c5425c8b72db5bb4
 en_gd_sol_common.ice,3f\374d3ce809469e3666c4571719e017
+サンドッツ,Sand Dotts,en_r02_gd_forlt_ba.ice,97\497162e65294fd6a024e070d5e24f4
+en_gd_forlt_common.ice,82\87196a8ad1b27e41de93aff3c8db97
 アルマロンゴ,Alma Rongo,en_r02_nat_armma_ba.ice,bb\fc356206a5b3e807672cfe7eacfc38
 en_nat_armma_common.ice,d5\da138f5d9ff25cfce478e0cb381edb
 デューンベア,Dune Bear,en_r02_nat_bea_ba.ice,14\bf804df4b8fbaffaba3f555c4ce5d3
@@ -226,6 +230,7 @@ en_nat_gdn_common.ice,75\4cdc61ca1f14244faa04679c1cc4e4
 スパルザイル・ロア,Sparzile Lore,en_r02_nat_gma_bo.ice,9e\fe6f86e0282d1841c577d6ef82a25f
 スパルガン・ロア,Spargun A Lore,en_r02_nat_gma_gu.ice,5e\1e2ef5f1642e0e2a1977f417d213d5
 ヒート・スパルザイル,Heat Sparzile,en_r02_nat_gma_bobi.ice,67\043ad109bc519e08b098c9b1cbbd89
+ハイ・H・スパルザイル,High H Sparzile,en_r02_nat_gma_bobih.ice,03\f71b63ab5b126170a3b6670a00114e
 en_nat_gma_common.ice,e1\f5ff02d4bfbcb3fc11d90e20eb964b
 ディンゲール・ロア,Dingale Lore,en_r02_nat_hmc_ba.ice,16\cfdefef8b7c0ab63c6197cd06241b8
 en_nat_hmc_common.ice,6d\175c78f084bdbba60ddd5a88e26bd3
@@ -341,6 +346,8 @@ en_gd_tyu_common.ice,9f\9ef45c54c3592e9700cf4124773eb5
 レリーヌ,Relyn,en_r03_gd_wic_ba.ice,8f\d22b4e2697dc43c4d9427c7db6978f
 レリーヌ,Relyn,en_r03_gd_wic_ba_ag.ice,8b\7ce2622708bb6ce3f38adb527ae2c5,ベテラン,Veteran
 en_gd_wic_common.ice,f0\b722570f06f39aa9dd8213d1c95798
+フリッツ,Freeztts,en_r03_gd_forlt_ba.ice,2b\66d4a846df5bcc207c7f1a7bbc1af8
+en_gd_forlt_common.ice,82\87196a8ad1b27e41de93aff3c8db97
 ブリザロンゴ,Blizza Rongo,en_r03_nat_armma_ba.ice,ba\33991d6a43b2003c6d02a0c1c9f75c
 en_nat_armma_common.ice,d5\da138f5d9ff25cfce478e0cb381edb
 ケーニヒスイエーデ,Konigssee Yedi,en_r03_nat_bea_ice.ice,af\92d206f8d6662ca23c34d3872fee5a
@@ -451,6 +458,8 @@ en_gd_ufo_common.ice,df\ccc95a5d3cf8ed0ac8073cfdb8a8c0
 ニルス・スティア,Nils Stia,en_r04_gd_zrf_ba_ag.ice,28\2e274e35b1b5b8e4b6f6d7d53827ec,ベテラン,Veteran
 ニルス・ヴェラ,Nils Vera,en_r04_gd_zrf_rai.ice,2e\118c13495423b01502e722f11fac50
 en_gd_zrf_common.ice,dd\88022374eb9c8f10e83720ec4ae68c
+ヴァニッツ,Vanizz,en_r04_gd_forlt_ba.ice,c7\c47b6b5424d43c369ca7114510634f
+en_gd_forlt_common.ice,82\87196a8ad1b27e41de93aff3c8db97
 ヴォルガロンゴ,Vol Garongo,en_r04_nat_armma_ba.ice,fd\c93739900a80c98874d40b62432ba6
 en_nat_armma_common.ice,d5\da138f5d9ff25cfce478e0cb381edb
 ヴォルグベア,Volg Bear,en_r04_nat_bea_ba.ice,0c\3e47e0969b85afbf0505b728b4a65d
@@ -539,6 +548,8 @@ en_non_trt_common.ice,68\6aa7d24905ea09a6441e7a9c102431
 ,,en_s01_mon_01.ice,6c\fb7827ac59b36662550f938eeb4c7a
 ,,en_gd_nyb_ex.ice,5f\8b2ac6cdeaa4ea1088b7f2a4513d8c
 en_gd_nyb_common.ice,51\c76204c733f9a562684eb64abcecd8
+ガラガロンゴ,Gara Garongo,en_nat_armma_ba.ice,0f\b6076b4176cdf61ea3839a9271d955
+en_nat_armma_common.ice,d5\da138f5d9ff25cfce478e0cb381edb
 ハイ・ゴロロロクス,High Gorororox,en_r05_gd_gor_baldh.ice,73\92a9bb840e4d5064ba1a36b983fc37
 en_gd_gor_common.ice,42\b1bba7ca2e1d2461269f93edf2b8f7
 マリオネス,Marioness,en_r05_gd_gho_ba.ice,a9\28d67c967835bf41eb177ff496f365
@@ -547,16 +558,22 @@ en_gd_gho_common.ice,70\01215589d9b3360d46094a45705f8a
 ヴェノギア,Venogia,en_r05_gd_zft_ba.ice,ad\363b43e405da5c0c24da048e757eb2
 ヴェノギア・ヴェラ,Venogia Vera,en_r05_gd_zft_rai.ice,0e\ac7b2c4a5ab56f38709bccdb779ef5
 ゼフェット・ヴェノギア,Zephetto Venogia,en_r05_gd_zft_str.ice,a2\3911821f1df4cbce997b727cbc60a9
+ハイ・ヴェノギア,High Venogia,en_r05_gd_zft_bah.ice,b4\f585f4a6d3c25351cd9364a64ee404
 en_gd_zft_common.ice,2e\8202a869344df24699527b96ef2b8d
 ハイ・ギルナッチ,High Gillnach,en_r05_nat_zmr_rsh.ice,39\6ce120d9b0a3ed78dbc64bdd7d70a6
 en_nat_zmr_common.ice,08\c9a2ec93a19074025b833001f5a9f5
 ボルガリス,Volgris,en_r05_non_myt_a.ice,d9\2bbb7a41a5cc2d9782270828a6b016
 en_non_myt_common.ice,d6\cc96ec78b2f3328190a77a42babd66
 調査隊員[長槍],Research Team Member (Partisan),en_r05_non_cml1_mob.ice,d8\4271fbf8c7f7af20ba2c5a295c677a
+オルタ・ガロア,Alter Garoa,en_r05_non_cml1_gar.ice,e9\8398ea1f749c0e89da26340cf350d8
+トーナ,Reyna,en_r05_non_cml1_rdr.ice,c3\e039828c3f0e4a5767775680bf597f
+オルタ・ガロア,Alter Garoa,en_r05_non_cml1_gar2.ice,e5\4600aca3e1c0152b7babd4fb2d1f6e
 en_non_cml1_common.ice,50\72a4250a7297371986b6fd04497869
 調査隊員[長杖],Research Team Member (Rod),en_r05_non_cml2_mob.ice,c2\a94f683d44fd4a05d035fd82c9c93d
+カイイ,Derie,en_r05_non_cml2_rdr.ice,36\943aa93a6854b9c642cd3017780b12
 en_non_cml2_common.ice,fa\39703a4319c343cbbc3165c8dbc1c4
 調査隊員[大剣],Research Team Member (Sword),en_r05_non_cml3_mob.ice,70\92943000497a928ecfdf4aa1d33ba2
+レインディ,Reindy,en_r05_non_cml3_rdr.ice,3d\9e449f3ce71f16b9a508dee75903e5
 en_non_cml3_common.ice,66\31149d2a395b6888fbe56fe2875d72
 オルタ・クロフォード,Alter Crawford,en_r05_non_cml4_crf.ice,a2\5ff68d8f1c37cd334af587db7e5261
 en_non_cml4_common.ice,77\dea4be7eae8f22da8ba023713d60ec
@@ -612,7 +629,9 @@ en_stl_solsw_common.ice,4e\975ec113c2b32384f68709940acf19
 ハルヴァルディ,Halvaldi,en_r05_stl_pnr_ba.ice,71\c4e03a9acbbe2c9ee787a21e7ed75b
 ハルヴァルディ・ヴェラ,Halvaldi Vera,en_r05_stl_pnr_rai.ice,aa\0c56ed6d9d8f0ef873817d91889f56
 アーンズゥ,Arnz,en_r05_stl_bbd_ba.ice,ad\5dd09d6885cd04949cce9521e71f21
+ハイ・アーンズゥ,High Arnz,en_r05_stl_bbd_bah.ice,90\4064153b8e264e3a6ed5b33d91a366
 en_stl_bbd_common.ice,9e\28c10e7e704b9678698f7d849b7b10
+オルタ・アストレイジ,Alter Astreage,en_r05_stl_dhu_ba1.ice,a3\64443c1d709fd5868873c849baf39a
 ゼレヴィン,Zelvin,en_r05_stl_mzc_ba.ice,7e\05983c856c7990aeb583a3f6a0eb14
 ハイ・ゼレヴィン,High Zelvin,en_r05_stl_mzc_bah.ice,26\fc2e69567efc9bfc16006ad253ca1f
 en_stl_mzc_common.ice,53\d32c80a3be14e5d9ceee5b0d89aff8
@@ -659,6 +678,8 @@ en_rem_gla_common.ice,7a\a47fcdb645b0e5e4842a6287d76203
 en_rem_ang_common.ice,9d\e0f32c8e36ab512fcd998d64540ff7
 ルイノ・シュレイダΛ,Ruine Shraider Λ,en_r05_rem_zsh_ba.ice,46\ce3dc49f54f2f8c761cd9a816b0685
 en_rem_zsh_common.ice,66\18efe0413e9b12bf12ec26b1deaa75
+ルイノ・エルダー,Ruine Elder,en_r05_rem_eld_ba.ice,de\c3d6985b8eac19d09828315e469af0
+en_rem_eld_common.ice,6a\0e9edd87a1953f780b1410816a7f68
 en_gd_flo_eff.ice,a8\42fb661ed8319ab2349b0be5578eee
 en_gd_gia_eff.ice,f8\3bab9cbdd38b0641a47a91a4dd7cb4
 en_gd_kpy_eff.ice,6e\0d8a1df8942306521ab87ef7027c80
